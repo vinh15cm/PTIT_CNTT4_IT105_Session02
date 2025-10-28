@@ -1,0 +1,158 @@
+BÀI 1:
+1,giao dịch bán hàng: TPS(Transaction Processing System)
+2,phân tích xu hướng kinh doanh:DSS(Decision Support System)
+3,Bảng tổng quan hiệu suất hàng tháng cho CEO:EIS(Executive Information System)
+
+BÀI 2:
+--------Ứng dụng ngân hàng số----------
+1,Yêu cầu chức năng
+-đăng nhập và xác thực người dùng: người dùng đăng nhâp bằng mật khẩu ,vân tay hoặc faceID
+- chuyển tiền trực tuyến: cho phép người dùng nhập số tài khoản , số tiền , nội dung và xác nhận giao dịch
+- tra cứu lịch sử giao dịch : hiển thị danh sách các giao dịch gần nhất , có thể lọc theo ngày , loại giao dịch
+2,yêu cầu phi chức năng
+-bảo mật cao: dữ liệu phải được mã hóa , xác thực 2 lớp
+-hiệu năng và tốc độ phản hồi : xử lí giao dịch < 3 giây
+-tính khả dụng : hoạt động ổn định 24/7, thời gian gián đoạn < 0,1%/năm
+
+BÀI 3:
+----------mô tả hệ thống shoppe--------
+1,Người dùng
+-người mua hàng
+-người bán
+-nhân viên shoppe
+2, phần cứng
+- máy chủ (server) lưu trữ dữ liệu và xử lí giao dịch
+- thiết bị người dùng : điện thoại , máy tính , máy tính bảng
+- thiết bị giao hàng , máy quét mã , hệ thống POS tại kho
+3, phần mềm
+-ứng dụng shoppe(app&web)
+-thiết bị người dùng:điện thoại , máy tính ,...
+-phần mêm trung gian kết nối với ví điện tử , ngân hàng , nhà vận chuyển
+4, hệ thống bên ngoài
+- ngân hàng(thoanh toán online)
+- đơn vị vận chuyển(GHN,J&T,...)
+- hệ thống ví điện tử (shoppePay, MoMo)
+5,Quy trình nghiệp vụ
+-quy trình mua hàng: tìm kiếm ->đặt hang -> thanh toán -> vận chuyển -> đánh giá
+- quy trình hoàn hàng , hoàn tiền , khuyến mãi , chăm sóc khách hàng
+6,luật lệ, quy định
+-quy định thương mại điện tử Việt Nam
+- luật bảo vệ quyền lợi người tiêu dùng
+- chính sách bảo mật dữ liệu cá nhân và thanh toán điện tử
+
+BÀI 4:
+1. Giới thiệu (Introduction)
+Trình bày mục đích của tài liệu, phạm vi của hệ thống học trực tuyến và đối tượng sử dụng (học viên, giảng viên, quản trị viên).
+2. Mô tả tổng quan hệ thống (Overall Description)
+Cung cấp cái nhìn tổng thể về hệ thống, môi trường hoạt động, các ràng buộc, và giả định ban đầu.
+3. Yêu cầu chức năng (Functional Requirements)
+Xác định chi tiết các chức năng mà hệ thống cần có, như đăng ký học, tham gia khóa học, làm bài kiểm tra, chấm điểm.
+4. Yêu cầu phi chức năng (Non-functional Requirements)
+Trình bày các yêu cầu về hiệu năng, bảo mật, khả năng mở rộng, tính dễ sử dụng, và độ tin cậy của hệ thống.
+5. Thiết kế giao diện và mô hình hệ thống (Interface and System Models)
+Mô tả sơ đồ use case, luồng dữ liệu và phác thảo giao diện người dùng cho các vai trò khác nhau.
+6. Yêu cầu dữ liệu (Data Requirements)
+Liệt kê các loại dữ liệu được quản lý như thông tin người dùng, khóa học, bài học, kết quả học tập.
+7. Ràng buộc hệ thống (System Constraints)
+Nêu các giới hạn về phần cứng, phần mềm, công nghệ hoặc quy định mà hệ thống phải tuân thủ.
+
+BÀI 5:
+1. Phỏng vấn 
+Ưu điểm: Giúp thu thập thông tin chi tiết, nắm rõ yêu cầu và mong muốn thực tế của người dùng
+Hạn chế: Tốn thời gian, phụ thuộc vào kỹ năng phỏng vấn và khả năng diễn đạt của người được hỏi
+Khi nên dùng: Khi cần hiểu sâu về nhu cầu, hành vi và quy trình làm việc của người dùng
+Tình huống ví dụ: Phỏng vấn giáo viên để hiểu cách họ tạo bài giảng trên hệ thống học trực tuyến
+2. Quan sát
+Ưu điểm: Ghi nhận hành vi thực tế, giúp phát hiện vấn đề người dùng không nhận ra hoặc không diễn tả được
+Hạn chế: Mất thời gian, dễ gây ảnh hưởng đến hành vi tự nhiên của người dùng nếu họ biết đang bị quan sát
+Khi nên dùng: Khi cần đánh giá mức độ dễ sử dụng hoặc cách người dùng tương tác thật với hệ thống
+Tình huống ví dụ: Quan sát sinh viên thao tác đăng ký khóa học để phát hiện điểm khó sử dụng trong giao diện
+3. Quan sát 
+Ưu điểm: Phản ánh hành vi thực tế, tránh sai lệch do người dùng mô tả chủ quan
+Hạn chế: Có thể gây ảnh hưởng đến hành vi tự nhiên của người được quan sát, mất thời gian
+Khi nên dùng: Khi muốn hiểu rõ cách người dùng tương tác thật với hệ thống
+Tình huống ví dụ: Quan sát sinh viên thao tác khi đăng ký khóa học trực tuyến để phát hiện điểm khó sử dụng
+4. Phân tích tài liệu
+Ưu điểm: Giúp hiểu quy trình hiện tại, chính sách và quy định mà hệ thống cần tuân thủ
+Hạn chế: Tài liệu có thể lỗi thời hoặc không phản ánh đúng thực tế vận hành
+Khi nên dùng: Khi cần nắm quy trình nghiệp vụ, quy định hoặc dữ liệu lịch sử trước khi thiết kế hệ thống
+Tình huống ví dụ: Phân tích quy định đào tạo, biểu mẫu đăng ký khóa học và báo cáo kết quả học tập hiện hành
+
+BÀI 6:
+Hệ thống quản lý bệnh viện
+1: Yếu tố môi trường:
+- Người dùng: bác sĩ, y tá, bệnh nhân, nhân viên hành chính
+- Phần cứng: máy tính, máy chủ, thiết bị y tế kết nối mạng
+- Phần mềm: hệ điều hành, phần mềm bệnh án, phần mềm thanh toán
+- Hệ thống bên ngoài: bảo hiểm y tế, ngân hàng, Bộ Y tế
+- Quy trình nghiệp vụ: khám bệnh, kê đơn, nhập viện, thanh toán
+- Luật lệ: bảo mật thông tin, quy định lưu trữ hồ sơ, quy định bảo hiểm
+2: Tác động đến yêu cầu kỹ thuật:
+-Giao diện dễ dùng, phân quyền người dùng rõ ràng
+- Tương thích nhiều thiết bị, hoạt động ổn định
+- Bảo mật dữ liệu, sao lưu định kỳ
+- Hỗ trợ kết nối API với hệ thống ngoài
+- Tuân thủ quy trình bệnh viện và quy định pháp lý
+
+BÀI 7:
+1. Khách hàng (Người gửi/nhận hàng)
+-vai trò : Sử dụng ứng dụng để gửi và theo dõi đơn hàng
+- mối quan tâm : Giao hàng nhanh, đúng hẹn, có thể theo dõi trạng thái, thanh toán an toàn.
+- mức ưu tiên : critical
+2. Tài xế giao hàng
+-vai trò : Nhận đơn, giao hàng, cập nhật trạng thái đơn.
+- mối quan tâm :Ứng dụng dễ dùng, định vị chính xác, thanh toán minh bạch, nhận đơn công bằng
+- mức ưu tiên : critical
+3. Quản trị viên hệ thống (Admin)
+-vai trò : Quản lý tài khoản, đơn hàng, xử lý khiếu nại.
+- mối quan tâm :Quản lý hiệu quả, giám sát hoạt động, truy cập dữ liệu nhanh chóng.
+- mức ưu tiên : major
+4. Doanh nghiệp đối tác (Cửa hàng, công ty thương mại điện tử)
+-vai trò : Gửi nhiều đơn hàng qua hệ thống.
+- mối quan tâm : Kết nối API ổn định, theo dõi đơn hàng hàng loạt, báo cáo giao hàng định kỳ.
+- mức ưu tiên : major
+5. Bộ phận hỗ trợ khách hàng (CSKH)
+-vai trò : Tiếp nhận và xử lý vấn đề từ người dùng.
+- mối quan tâm :Truy cập thông tin đơn hàng dễ dàng, có công cụ tra cứu và phản hồi nhanh.
+- mức ưu tiên : minor
+
+BÀI 8 :
+Quy trình mua hàng online trên website thương mại điện tử
+
+Yêu cầu chức năng (Functional Requirements):
+-Đăng ký/đăng nhập tài khoản: Người dùng có thể tạo tài khoản và đăng nhập để mua hàng.
+-Tìm kiếm và xem sản phẩm: Hệ thống cho phép người dùng tìm kiếm theo tên, danh mục, giá...
+-Thêm sản phẩm vào giỏ hàng : Người dùng có thể thêm, xóa hoặc chỉnh sửa số lượng sản phẩm trong giỏ.
+-Thanh toán và theo dõi đơn hàng: Hệ thống hỗ trợ nhiều phương thức thanh toán và hiển thị trạng thái giao hàng.
+
+Yêu cầu phi chức năng (Non-Functional Requirements):
+-Hiệu năng (Performance): Hệ thống phải phản hồi trong vòng < 3 giây cho mỗi thao tác của người dùng.
+-Bảo mật (Security) : Dữ liệu cá nhân và thông tin thanh toán của người dùng phải được mã hóa và bảo vệ.
+-Tính sẵn sàng (Availability) : Hệ thống cần hoạt động liên tục, đảm bảo uptime ≥ 99%.
+
+BÀI 9:
+Hệ thống đặt món ăn tại quán
+1. Giới thiệu
+Trình bày mục đích, phạm vi và đối tượng sử dụng của hệ thống đặt món ăn
+2. Tổng quan hệ thống
+Mô tả ngắn về hoạt động của quán, quy trình đặt món và vai trò của các bên liên quan
+3. Mục tiêu hệ thống
+Xác định các mục tiêu chính như tăng tốc quy trình đặt món, giảm sai sót và cải thiện trải nghiệm khách hàng
+4. Mô tả chức năng hệ thống
+Liệt kê và giải thích các chức năng chính như đăng nhập, đặt món, thanh toán, theo dõi đơn hàng
+5. Yêu cầu chức năng
+Trình bày chi tiết từng chức năng, đầu vào, đầu ra và hành vi mong muốn của hệ thống
+6. Yêu cầu phi chức năng
+Nêu các yêu cầu về hiệu năng, bảo mật, khả năng mở rộng và độ ổn định của hệ thống
+7. Môi trường hệ thống
+Xác định phần cứng, phần mềm, người dùng, quy trình nghiệp vụ và hệ thống liên quan
+8. Ràng buộc và giả định
+Mô tả các yếu tố giới hạn như công nghệ, ngân sách, thời gian và những giả định khi thiết kế
+9. Kiểm thử và chấp nhận
+Trình bày tiêu chí và phương pháp để kiểm tra, đánh giá và nghiệm thu hệ thống
+10. Phụ lục
+Tổng hợp tài liệu tham khảo, định nghĩa thuật ngữ và biểu mẫu sử dụng trong quá trình phát triển.
+
+
+
+
